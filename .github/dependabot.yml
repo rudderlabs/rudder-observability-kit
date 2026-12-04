@@ -29,17 +29,6 @@ updates:
       actions:
         patterns:
           - "*"
-  - package-ecosystem: "pip"
-    directory: "/"
-    schedule:
-      interval: "weekly"
-    cooldown:
-      default-days: 7
-    groups:
-      pip-security:
-        applies-to: security-updates
-        patterns:
-          - "*"
   - package-ecosystem: "npm"
     directory: "/"
     schedule:
