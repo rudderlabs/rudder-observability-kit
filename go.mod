@@ -1,10 +1,10 @@
 module github.com/rudderlabs/rudder-observability-kit
 
-go 1.27.4
+go 1.27.5
 
 require (
 	github.com/iancoleman/strcase v0.3.0
-	github.com/rudderlabs/rudder-go-kit v0.87.0
+	github.com/rudderlabs/rudder-go-kit v0.89.0
 	github.com/stretchr/testify v1.12.1
 	gopkg.in/yaml.v3 v3.0.1
 )
